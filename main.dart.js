@@ -16701,7 +16701,7 @@ r=J.aw(p)
 o=r.i(p,"label")
 u.toString
 u=document
-u.title=o
+u.title=o||"Dragan Novakovic | Portfolio"
 r=r.i(p,"primaryColor")
 n=u.querySelector("#flutterweb-theme")
 if(n==null){n=u.createElement("meta")
@@ -39523,7 +39523,7 @@ t=new Z.yO(new B.C8(new G.HI(!0,!0,!0,t,s),C.o9,C.l,!1,q,!0,C.lT,!1,q,r,C.Q,q),q
 return M.kL(C.ao,new T.cF(new V.aq(m,0,m,0),new M.qL(new E.nD(n,u,0,C.bq,0,new P.H(1/0,56),q),new A.ph(new Y.AK(this),q),t,C.bq,q),q),C.ad,new P.u(4294441210),0,q,C.n,q,q,C.b8)},
 u3:function(){var u=null
 return H.b([new B.pv(new Y.AE(),L.d7("Home",A.bl(u,u,new P.u(4282728539),u,u,u,u,u,"ProductSans",u,u,12,u,u,u,u,!0,1,u,u,u,u,u).dz(new P.u(4283477952))),u)],[N.ab])},
-nB:function(a){var u,t,s,r,q,p=this,o=null,n="NexaBold",m=4282728539,l="I am Dragan Novakovic, Full-Stack Developer with over 5 years expirence working on the Web.",k="ProductSans",j=F.aK(a,!1).a.a<768?24:0,i=A.bl(o,o,C.n,o,o,o,o,o,o,o,o,14,o,o,o,o,!0,o,o,o,o,o,o),h=A.bl(o,o,new P.u(m),o,o,o,o,o,n,o,o,45,o,C.aO,o,o,!0,1,o,o,o,o,o)
+nB:function(a){var u,t,s,r,q,p=this,o=null,n="NexaBold",m=4282728539,l="I am Dragan Novakovic, Full-Stack Developer with over 5 years of experience working on the Web.",k="ProductSans",j=F.aK(a,!1).a.a<768?24:0,i=A.bl(o,o,C.n,o,o,o,o,o,o,o,o,14,o,o,o,o,!0,o,o,o,o,o,o),h=A.bl(o,o,new P.u(m),o,o,o,o,o,n,o,o,45,o,C.aO,o,o,!0,1,o,o,o,o,o)
 h=Q.fk(o,h.KE("NexaLight",F.aK(a,!1).a.a<768?36:45),"About")
 u=A.bl(o,o,new P.u(m),o,o,o,o,o,n,o,o,45,o,C.aO,o,o,!0,1,o,o,o,o,o)
 t=F.aK(a,!1).a.a<768?36:45
@@ -39533,16 +39533,16 @@ else{h=P.ql(" f",!0)
 P.TL(0,0,91,"startIndex")
 h=H.a1_(l,h,"\nf",0)}h=L.d7(h,A.bl(o,o,new P.u(m),o,o,o,o,o,k,o,o,17,o,o,o,o,!0,1.2,o,o,o,o,o))
 u=F.aK(a,!1).a.a<768?12:24
-t=L.d7("I am a Full Stack Developer with over 5 years of experience in the industry, working both on Web as well as native applications. While I excel at working with a team, having experienced managing a remote group of developers, I am also capable of single-handedly delivering projects from start to finish. With my skills and experience, I always strive to produce clean, robust and highly tested code for every project. Having a very broad experience with numerous tools/languages and technologies, I specialize in building modern enterpise web applications and high-scale data processing pipelines with latest tehnologies. Working on front-end with React and Typescript, managing API servers with Node.js and writing Mobile apps with Flutter or React Native.",A.bl(o,o,new P.u(4286939548),o,o,o,o,o,k,o,o,12,o,o,o,1.5,!0,1,o,o,o,o,o))
+t=L.d7("I am a Full Stack Developer with over 5 years of experience in the industry, working both on Web as well as native applications. While I excel at working with a team, having experienced managing a remote group of developers, I am also capable of single-handedly delivering projects from start to finish. With my skills and experience, I always strive to produce clean, robust and highly tested code for every project. Having a very broad experience with numerous tools/languages and technologies, I specialize in building modern enterprise web applications and high-scale data processing pipelines with latest technologies. Working on front-end with React and Typescript, managing API servers with Node.js and writing Mobile apps with Flutter or React Native.",A.bl(o,o,new P.u(4286939548),o,o,o,o,o,k,o,o,12,o,o,o,1.5,!0,1,o,o,o,o,o))
 s=F.aK(a,!1).a.a<768?24:48
 r=N.ab
 q=[r]
 q=F.aK(a,!1).a.a<768?T.dT(H.b([p.u6(),new T.by(o,24,o,o),p.u9(a)],q),C.be,C.a2,C.bV):T.lf(H.b([new T.dY(1,C.aN,p.u6(),o),new T.by(40,o,o,o),new T.dY(1,C.aN,p.u9(a),o)],q),C.be,C.a2,C.ap)
 return T.dT(H.b([new T.by(o,j,o,o),i,new T.by(o,4,o,o),h,new T.by(o,u,o,o),new T.cF(new V.aq(0,0,80,0),t,o),new T.by(o,s,o,o),q],[r]),C.be,C.ie,C.bV)},
 u9:function(a){var u=null,t=this.c,s=new H.aZ(t,new Y.AG(this,a),[H.m(t,0),T.cF]).bT(0)
-return T.dT(H.b([L.d7("What Skill I Have",A.bl(u,u,new P.u(4282728539),u,u,u,u,u,"ProductSans",u,u,17,u,u,u,u,!0,1.2,u,u,u,u,u)),new T.JI(s,u)],[N.ab]),C.be,C.a2,C.ap)},
+return T.dT(H.b([L.d7("What Skills I Have",A.bl(u,u,new P.u(4282728539),u,u,u,u,u,"ProductSans",u,u,17,u,u,u,u,!0,1.2,u,u,u,u,u)),new T.JI(s,u)],[N.ab]),C.be,C.a2,C.ap)},
 u6:function(){var u=null,t="ProductSans"
-return T.dT(H.b([L.d7("Experience",A.bl(u,u,new P.u(4282728539),u,u,u,u,u,t,u,u,17,u,u,u,u,!0,1.2,u,u,u,u,u)),L.d7("Self managed multiple projects, worked on startups, large enterpise ERP systems, Managment aplications, online games.",A.bl(u,u,new P.u(4286939548),u,u,u,u,u,t,u,u,12,u,u,u,1.5,!0,1,u,u,u,u,u)),new T.by(u,8,u,u),this.Dn()],[N.ab]),C.be,C.a2,C.ap)},
+return T.dT(H.b([L.d7("Experience",A.bl(u,u,new P.u(4282728539),u,u,u,u,u,t,u,u,17,u,u,u,u,!0,1.2,u,u,u,u,u)),L.d7("Self-managed multiple projects, worked on startups, large enterprise ERP systems, management applications, online games.",A.bl(u,u,new P.u(4286939548),u,u,u,u,u,t,u,u,12,u,u,u,1.5,!0,1,u,u,u,u,u)),new T.by(u,8,u,u),this.Dn()],[N.ab]),C.be,C.a2,C.ap)},
 Dn:function(){var u=this.d
 return T.dT(new H.aZ(u,new Y.AF(this),[H.m(u,0),N.ab]).bT(0),C.az,C.a2,C.ap)},
 u8:function(a){var u=null,t=[N.ab]
@@ -39578,7 +39578,7 @@ Y.AH.prototype={
 $0:function(){C.aw.qS(window,"https://www.linkedin.com/in/dragan-novakovic-459745133/","LinkedIn")},
 $S:0}
 Y.AI.prototype={
-$0:function(){C.aw.qS(window,"https://github.com/Dragan1810","Github")},
+$0:function(){C.aw.qS(window,"https://github.com/dragan-novakovic","Github")},
 $S:0}
 Y.AJ.prototype={
 $0:function(){C.aw.qS(window,"https://twitter.com/Pinowood_401","Twitter")},
@@ -39588,13 +39588,13 @@ K:function(a){return new S.pt(new F.pF(null),X.U5(C.G,C.G,C.G),!1,null)}}
 F.pF.prototype={
 aV:function(){return new F.MN(C.v)}}
 F.MN.prototype={
-K:function(a){var u,t="Okt 2017",s=$.PZ()
+K:function(a){var u,t="Oct 2017",s=$.PZ()
 s.toString
 u=$.Zc=F.aK(a,!1)
 $.QW=u.a.a
 u.c
 $.Zd=s
-return new Y.AD(H.b(["React","TypeScript","Node.js","Rust","React Native","Flutter","Android","iOS","Docker","PostgresSQL","Reactive Programming","Tensorflow.js"],[P.i]),H.b([new Y.k_(t,"Present","Bridgewater Labs","Sr. Software Engineer"),new Y.k_("Apr 2015",t,"Sirmium ERP","React Native Developer")],[Y.k_]),null)},
+return new Y.AD(H.b(["React","TypeScript","Node.js","Rust","React Native","Flutter","Android","iOS","Docker","PostgreSQL","Reactive Programming","Tensorflow.js"],[P.i]),H.b([new Y.k_(t,"Present","Bridgewater Labs","Sr. Software Engineer"),new Y.k_("Apr 2015",t,"Sirmium ERP","React Native Developer")],[Y.k_]),null)},
 $aa1:function(){return[F.pF]}}
 M.Gn.prototype={
 K:function(a){return new A.ph(new M.Go(this),null)}}
