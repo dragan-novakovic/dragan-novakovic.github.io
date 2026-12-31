@@ -39523,7 +39523,7 @@ t=new Z.yO(new B.C8(new G.HI(!0,!0,!0,t,s),C.o9,C.l,!1,q,!0,C.lT,!1,q,r,C.Q,q),q
 return M.kL(C.ao,new T.cF(new V.aq(m,0,m,0),new M.qL(new E.nD(n,u,0,C.bq,0,new P.H(1/0,56),q),new A.ph(new Y.AK(this),q),t,C.bq,q),q),C.ad,new P.u(4294441210),0,q,C.n,q,q,C.b8)},
 u3:function(){var u=null
 return H.b([new B.pv(new Y.AE(),L.d7("Home",A.bl(u,u,new P.u(4282728539),u,u,u,u,u,"ProductSans",u,u,12,u,u,u,u,!0,1,u,u,u,u,u).dz(new P.u(4283477952))),u)],[N.ab])},
-nB:function(a){var u,t,s,r,q,p=this,o=null,n="NexaBold",m=4282728539,l="I am Dragan Novakovic, Full-Stack Developer with over 5 years of experience working on the Web.",k="ProductSans",j=F.aK(a,!1).a.a<768?24:0,i=A.bl(o,o,C.n,o,o,o,o,o,o,o,o,14,o,o,o,o,!0,o,o,o,o,o,o),h=A.bl(o,o,new P.u(m),o,o,o,o,o,n,o,o,45,o,C.aO,o,o,!0,1,o,o,o,o,o)
+nB:function(a){var u,t,s,r,q,p=this,o=null,n="NexaBold",m=4282728539,l="I am Dragan Novakovic, Full-Stack Developer with over 11 years of experience working on the Web.",k="ProductSans",j=F.aK(a,!1).a.a<768?24:0,i=A.bl(o,o,C.n,o,o,o,o,o,o,o,o,14,o,o,o,o,!0,o,o,o,o,o,o),h=A.bl(o,o,new P.u(m),o,o,o,o,o,n,o,o,45,o,C.aO,o,o,!0,1,o,o,o,o,o)
 h=Q.fk(o,h.KE("NexaLight",F.aK(a,!1).a.a<768?36:45),"About")
 u=A.bl(o,o,new P.u(m),o,o,o,o,o,n,o,o,45,o,C.aO,o,o,!0,1,o,o,o,o,o)
 t=F.aK(a,!1).a.a<768?36:45
@@ -39533,7 +39533,7 @@ else{h=P.ql(" f",!0)
 P.TL(0,0,91,"startIndex")
 h=H.a1_(l,h,"\nf",0)}h=L.d7(h,A.bl(o,o,new P.u(m),o,o,o,o,o,k,o,o,17,o,o,o,o,!0,1.2,o,o,o,o,o))
 u=F.aK(a,!1).a.a<768?12:24
-t=L.d7("I am a Full Stack Developer with over 5 years of experience in the industry, working both on Web as well as native applications. While I excel at working with a team, having experienced managing a remote group of developers, I am also capable of single-handedly delivering projects from start to finish. With my skills and experience, I always strive to produce clean, robust and highly tested code for every project. Having a very broad experience with numerous tools/languages and technologies, I specialize in building modern enterprise web applications and high-scale data processing pipelines with latest technologies. Working on front-end with React and Typescript, managing API servers with Node.js and writing Mobile apps with Flutter or React Native.",A.bl(o,o,new P.u(4286939548),o,o,o,o,o,k,o,o,12,o,o,o,1.5,!0,1,o,o,o,o,o))
+t=L.d7("I am a Full Stack Developer with over 11 years of experience in the industry, working both on Web as well as native applications. While I excel at working with a team, having experienced managing a remote group of developers, I am also capable of single-handedly delivering projects from start to finish. With my skills and experience, I always strive to produce clean, robust and highly tested code for every project. Having a very broad experience with numerous tools/languages and technologies, I specialize in building modern enterprise web applications and high-scale data processing pipelines with latest technologies. Working on front-end with React and Typescript, managing API servers with Node.js and writing Mobile apps with Flutter or React Native.",A.bl(o,o,new P.u(4286939548),o,o,o,o,o,k,o,o,12,o,o,o,1.5,!0,1,o,o,o,o,o))
 s=F.aK(a,!1).a.a<768?24:48
 r=N.ab
 q=[r]
@@ -39594,7 +39594,7 @@ u=$.Zc=F.aK(a,!1)
 $.QW=u.a.a
 u.c
 $.Zd=s
-return new Y.AD(H.b(["React","TypeScript","Node.js","Rust","React Native","Flutter","Android","iOS","Docker","PostgreSQL","Reactive Programming","Tensorflow.js"],[P.i]),H.b([new Y.k_(t,"Present","Bridgewater Labs","Sr. Software Engineer"),new Y.k_("Apr 2015",t,"Sirmium ERP","React Native Developer")],[Y.k_]),null)},
+return new Y.AD(H.b(["React","TypeScript","Node.js","Rust","React Native","Flutter","Android","iOS","Docker","PostgreSQL","Reactive Programming","Tensorflow.js"],[P.i]),H.b([new Y.k_("2020","Present","Akvelon","Senior Engineer"),new Y.k_(t,"2020","Bridgewater Labs","Sr. Software Engineer"),new Y.k_("Apr 2015",t,"Sirmium ERP","React Native Developer")],[Y.k_]),null)},
 $aa1:function(){return[F.pF]}}
 M.Gn.prototype={
 K:function(a){return new A.ph(new M.Go(this),null)}}
