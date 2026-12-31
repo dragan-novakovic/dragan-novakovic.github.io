@@ -39548,7 +39548,7 @@ return T.dT(new H.aZ(u,new Y.AF(this),[H.m(u,0),N.ab]).bT(0),C.az,C.a2,C.ap)},
 u8:function(a){var u=null,t=[N.ab]
 return T.dT(H.b([Z.SN(),new T.cF(new V.aq(12,12,12,12),T.lf(H.b([new T.cR(C.lS,u,u,this.u4(a),u),new T.cR(C.iW,u,u,this.ua(),u)],t),C.az,C.kz,C.ap),u)],t),C.az,C.a2,C.ap)},
 u4:function(a){var u=null,t=A.bl(u,u,new P.u(4286939548),u,u,u,u,u,"ProductSans",u,u,10,u,u,u,1.5,!0,1,u,u,u,u,u)
-return L.d7("\xa9 2019 DRAGAN NOVAKOVIC. ALL RIGHTS RESERVED.",t.xy(F.aK(a,!1).a.a<768?8:10))},
+return L.d7("\xa9 2019-2026 DRAGAN NOVAKOVIC. ALL RIGHTS RESERVED.",t.xy(F.aK(a,!1).a.a<768?8:10))},
 ua:function(){var u=4282728539,t=null
 return T.lf(H.b([D.eL(t,U.AU("assets/icons/ic_linkedIn.png",new P.u(u),20,20),C.Q,!1,t,t,t,t,t,t,t,t,t,t,new Y.AH(),t,t,t,t),new T.by(16,t,t,t),D.eL(t,U.AU("assets/icons/ic_google.png",new P.u(u),20,20),C.Q,!1,t,t,t,t,t,t,t,t,t,t,new Y.AI(),t,t,t,t),new T.by(16,t,t,t),D.eL(t,U.AU("assets/icons/ic_twitter.png",new P.u(u),20,20),C.Q,!1,t,t,t,t,t,t,t,t,t,t,new Y.AJ(),t,t,t,t)],[N.ab]),C.az,C.ie,C.ap)}}
 Y.AK.prototype={
